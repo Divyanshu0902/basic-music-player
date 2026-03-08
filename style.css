@@ -1,0 +1,91 @@
+body {
+
+    margin:0;
+    font-family:Arial;
+    background:#121212;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    height:100vh;
+    overflow:hidden;
+
+    color:white;
+
+}
+
+.player {
+
+    width:min(360px, 95vw);
+    height:min(640px, 95vh);
+
+    background:#1e1e1e;
+    border-radius:20px;
+
+    padding:20px;
+
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+
+    box-sizing:border-box;
+
+}
+
+.album-art {
+
+    height:200px;
+    background:#2a2a2a;
+    border-radius:15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:60px;
+
+}
+
+.song-info {
+
+    text-align:center;
+
+}
+
+.controls {
+
+    display:flex;
+    justify-content:center;
+    gap:20px;
+
+}
+
+button {
+
+    font-size:20px;
+    padding:10px 15px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+
+}
+
+.playlist {
+
+    flex:1;
+    overflow-y:auto;
+
+}
+
+.playlist ul {
+
+    list-style:none;
+    padding:0;
+
+}
+
+.playlist li {
+
+    padding:10px;
+    border-bottom:1px solid #333;
+
+}

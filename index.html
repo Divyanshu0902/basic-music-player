@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Music Player</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <div class="player">
+
+        <div class="album-art">
+            🎵
+        </div>
+
+        <div class="song-info">
+            <h2 id="song-title">Song Title</h2>
+            <p id="song-artist">Artist Name</p>
+        </div>
+
+        <div class="progress-section">
+            <input type="range" id="progress-bar" value="0">
+            <div class="time">
+                <span id="current-time">0:00</span>
+                <span id="duration">0:00</span>
+            </div>
+        </div>
+
+        <div class="controls">
+
+            <button id="prev">⏮</button>
+            <button id="play">▶</button>
+            <button id="next">⏭</button>
+
+        </div>
+
+        <div class="playlist">
+
+            <h3>Playlist</h3>
+
+            <ul id="playlist">
+
+                <li>Song One - Artist A</li>
+                <li>Song Two - Artist B</li>
+                <li>Song Three - Artist C</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
