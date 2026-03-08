@@ -12,10 +12,10 @@ const files = [
     "Shararat _ Dhurandhar.mp3",
     "Tu Hain Toh.mp3",
     "JAWAN_ Chaleya.mp3",
-    "songs/Garmi_ Street Dancer .mp3",
-    "songs/For A Reason - Karan Aujla .mp3",
-    "songs/Aayi Nai -Stree 2 .mp3",
-    "songs/Aaj Ki Raat _ Stree 2 .mp3",
+    "Garmi_ Street Dancer .mp3",
+    "For A Reason - Karan Aujla .mp3",
+    "Aayi Nai -Stree 2 .mp3",
+    "Aaj Ki Raat _ Stree 2 .mp3",
 
 ];
 
