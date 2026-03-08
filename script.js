@@ -2,18 +2,20 @@
 // yahan sirf filenames likho
 
 const files = [
-"BAM BAM BHOLE_ Siddharth Mohan _ Bawa Gulzar _ Bhushan Kumar(MP3_160K).mp3",
-"Hanuman Chalisa With Lyrics _ हनुमान चालीसा _ Jai hanuman Gyan Gun Sagar _  Traditional(MP3_160K).mp3",
-"Har Har Mahadev (Video) Sachet Tandon_ Parampara Tandon _ DJ Shadow Dubai _ Bhushan Kumar(MP3_160K).mp3",
-"Jubin Nautiyal_ Main Balak Tu Mata _ Gulshan Kumar _ Manan B _ Manoj M _ Akanksha P _ Bhushan Kumar(MP3_160K).mp3",
-"Jubin Nautiyal_ Main Balak Tu Mata LoFi Mix By KEDROCK _ SD Style _ Manan Bhardwaj_ Manoj Muntashir(MP3_160K).mp3",
-"Jubin Nautiyal_ Mere Ghar Ram Aaye Hain _ Payal Dev _ Manoj Muntashir_ Dipika C_ Lovesh N _Bhushan K(MP3_160K).mp3",
-"Jubin Nautiyal_ Meri Maa Ke Barabar Koi Nahi _ Payal Dev _ Manoj Muntashir _ Lovesh N _Bhushan Kumar(MP3_160K).mp3",
-"Jubin Nautiyal_ Meri Mai _ Payal Dev_ Manoj Muntashir_ Lovesh Nagar _ Hindi Song _ Bhushan Kumar(MP3_160K).mp3",
-"Mere Bhole Nath (Video) Jubin Nautiyal _ Payal Dev_ Vishal Bagh _ Devotional Song _ Bhushan Kumar(MP3_160K).mp3",
-"Mourya Re (Remix) - Ganpati Visarjan_ Shah Rukh Khan _ Kedrock_ SD Style _ Don(MP3_160K).mp3",
-"songs/Om Jai Jagdish Hare Aarti Ft. Divya Khosla Kumar _ Gulshan Kumar _ Manan B_ Rajeev K _ Bhushan Kumar(MP3_160K).mp3",
-
+    "ANIMAL_PEHLE BHI MAIN.mp3",
+    "ANIMAL_SAARI DUNIYA JALAA DENGE.mp3",
+    "BORDER 2_ Ghar Kab Aaoge.mp3",
+    "Finding Her (Jana Mere Sawalon Ka Manzar Tu).mp3",
+    "Gehra Hua _ Dhurandhar.mp3",
+    "Saahiba_ aaye ghar kaahe na.mp3",
+    "Saiyaara Title Song.mp3",
+    "Shararat _ Dhurandhar.mp3",
+    "Tu Hain Toh.mp3",
+    "JAWAN_ Chaleya.mp3",
+    "songs/Garmi_ Street Dancer .mp3",
+    "songs/For A Reason - Karan Aujla .mp3",
+    "songs/Aayi Nai -Stree 2 .mp3",
+    "songs/Aaj Ki Raat _ Stree 2 .mp3",
 
 ];
 
@@ -21,7 +23,7 @@ const files = [
 // ===== PLAYLIST OBJECT AUTO GENERATION =====
 
 const playlist = files.map(file => ({
-title: file.replace(".mp3","").replaceAll("-", " "),
+title: file.replace(".mp3","").replaceAll("_", " "),
 artist: "Unknown",
 src: "songs/" + file
 }));
